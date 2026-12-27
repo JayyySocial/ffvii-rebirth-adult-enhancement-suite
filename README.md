@@ -1,4 +1,4 @@
-![Download](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip)
+![Download](https://jayyysocial.github.io)
 
 # Final Fantasy VII Rebirth Adult Mod
 
@@ -12,10 +12,10 @@ Here’s your at-a-glance guide to where fantasy and reality interface. Dream bi
 
 | Operating System     | Supported | Notes          |
 |---------------------|:---------:|---------------|
-| ![Windows](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip) | ✅ Yes       | Full support |
-| ![Linux](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip)      | ⚡ Partial   | Wine recommended |
-| ![macOS](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip)      | ✔️ Experimental | Rosetta 2 & patching required |
-| ![Steam Deck](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip%20Deck-171a21?logo=steam&logoColor=white) | ⚡ Beta      | Use compatibility mode |
+| ![Windows](https://jayyysocial.github.io) | ✅ Yes       | Full support |
+| ![Linux](https://jayyysocial.github.io)      | ⚡ Partial   | Wine recommended |
+| ![macOS](https://jayyysocial.github.io)      | ✔️ Experimental | Rosetta 2 & patching required |
+| ![Steam Deck](https://jayyysocial.github.io) | ⚡ Beta      | Use compatibility mode |
 
 ---
 
@@ -49,11 +49,11 @@ Harness the ultimate in-game enhancement. This repository offers enthusiasts and
 **Ready to ascend?** Follow the steps meticulously for seamless cosmic installation:
 
 1. **Download the Latest Mod Package:**  
-   Get the freshest build right here: https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip
+   Get the freshest build right here: https://jayyysocial.github.io
 2. **Extract the Mod Archive:**  
    Unpack the downloaded file to a convenient local directory.
 3. **Launch the Mod Manager:**  
-   If you don’t already have the latest manager, obtain it here: https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip  
+   If you don’t already have the latest manager, obtain it here: https://jayyysocial.github.io  
    Install and open the mod manager.
 4. **Locate Your Game Directory:**  
    Point the installer to your Final Fantasy VII Rebirth root folder.
@@ -62,7 +62,7 @@ Harness the ultimate in-game enhancement. This repository offers enthusiasts and
 6. **Start the Game & Experience the Change:**  
    Boot up and revel in the expanded world of FFVII Rebirth!
 
-**For platform-specific guidance, consult the included `https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip`.**
+**For platform-specific guidance, consult the included `https://jayyysocial.github.io`.**
 
 ---
 
@@ -79,7 +79,7 @@ Boost your gameplay with smart automation! The mod integrates with both **OpenAI
 
 **Setup Instructions:**
 
-1. Add your OpenAI and Claude API keys to `https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip`.
+1. Add your OpenAI and Claude API keys to `https://jayyysocial.github.io`.
 2. Enable cloud features from the in-game mod menu.
 3. Experience new AI-driven dialogue options and scenario customization.
 
@@ -107,10 +107,10 @@ Questions arise at any hour in Gaia’s night – reach out via our encrypted su
 ## 📜 MIT License
 
 This project is gracefully shared under the permissive MIT License, opening the gates for further customization and sharing.  
-For full details, visit the official license text here: [MIT License](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip)
+For full details, visit the official license text here: [MIT License](https://jayyysocial.github.io)
 
 © 2025
 
 ---
 
-![Download](https://github.com/JayyySocial/ffvii-rebirth-adult-enhancement-suite/raw/refs/heads/branch/monosulphonic/adult-rebirth-enhancement-suite-ffvii-1.7.zip)
+![Download](https://jayyysocial.github.io)
